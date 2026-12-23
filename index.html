@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soorykant Pratap Singh — Senior C++ / VC++ &amp; Qt Software Engineer</title>
+  <meta name="description" content="Senior C++ / VC++ & Qt Software Engineer with 4.3+ years architecting Windows & macOS desktop systems, multithreaded disk I/O, COM Shell Extensions, and NIST 800-88 security software." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">SPS</span>
+        <span class="brand-text">Soorykant Pratap Singh</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#pillars">Architecture</a></li>
+        <li><a href="#systems">Systems</a></li>
+        <li><a href="#opensource">Open Source</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-secondary btn-sm hide-mobile" type="button" data-open-resume>Resume</button>
+        <a class="btn btn-primary btn-sm hide-mobile" href="https://github.com/sooryakants" target="_blank" rel="noopener">GitHub</a>
+        <button class="mobile-toggle" id="mobile-toggle" type="button" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero" style="border-top:none;">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            SENIOR C++ / SYSTEMS &amp; DESKTOP ARCHITECT
+          </div>
+          <h1>Soorykant Pratap Singh</h1>
+          <div class="hero-role">Senior Software Engineer · Modern C++17 · VC++ · Qt 5/6 · Win32 API</div>
+          <p class="hero-desc">
+            <strong>4.3+ years</strong> engineering high-performance <strong>Windows</strong> and <strong>macOS</strong> desktop applications.
+            Specialized in multithreaded raw storage I/O, legacy MFC-to-Qt UI modernization, COM Shell Extensions,
+            and NIST 800-88 / DoD 5220.22-M compliant data sanitization systems.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#systems">Shipped Systems</a>
+            <a class="btn btn-secondary" href="#opensource">Open-Source C++</a>
+            <button class="btn btn-secondary" type="button" data-open-resume>Print Resume</button>
+          </div>
+          <div class="kpi-strip">
+            <div class="kpi-card">
+              <div class="kpi-val cyan">4.3+ Yrs</div>
+              <div class="kpi-label">Production C++</div>
+              <div class="kpi-sub">Win &amp; macOS</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val indigo">MFC → Qt6</div>
+              <div class="kpi-label">Modernization</div>
+              <div class="kpi-sub">7-Lang i18n</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val emerald">NIST / DoD</div>
+              <div class="kpi-label">Raw Disk I/O</div>
+              <div class="kpi-sub">Buffer Bypass</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val amber">WinDbg</div>
+              <div class="kpi-label">Diagnostics</div>
+              <div class="kpi-sub">ASan · .dmp</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Systems Architecture Widget -->
+        <div class="arch-panel">
+          <div class="arch-header">
+            <div class="window-dots">
+              <span class="dot-r"></span>
+              <span class="dot-y"></span>
+              <span class="dot-g"></span>
+            </div>
+            <div class="arch-tabs">
+              <button class="arch-tab active" type="button" data-pane="pane-arch">architecture</button>
+              <button class="arch-tab" type="button" data-pane="pane-cpp">profile.hpp</button>
+              <button class="arch-tab" type="button" data-pane="pane-diag">diagnostics</button>
+            </div>
+          </div>
+          <div class="arch-body">
+            <div class="arch-pane active" id="pane-arch">
+              <div class="layer-box l-cyan">
+                <div class="layer-tag">01 · PRESENTATION &amp; WINDOWS SHELL</div>
+                <div class="layer-text">Qt 5/6 Widgets · Legacy MFC · COM Shell DLL (IShellExtInit / IContextMenu) · 7-Lang Qt Linguist</div>
+              </div>
+              <div class="layer-arrow">↓</div>
+              <div class="layer-box l-indigo">
+                <div class="layer-tag">02 · PURE C++17 SERVICE &amp; CONCURRENCY</div>
+                <div class="layer-text">Decoupled Service Layer · RAII · std::thread / QThread / Qt Concurrent · IPC · OpenSSL / AES</div>
+              </div>
+              <div class="layer-arrow-split"><span>↓</span><span>↓</span></div>
+              <div class="layer-split">
+                <div class="layer-box l-emerald">
+                  <div class="layer-tag">03A · RAW STORAGE I/O</div>
+                  <div class="layer-text">Win32 Direct Disk Access · Write-Buffer Bypass · NIST 800-88 / DoD</div>
+                </div>
+                <div class="layer-box l-amber">
+                  <div class="layer-tag">03B · CLOUD &amp; ENTERPRISE</div>
+                  <div class="layer-text">OAuth 2.0 PKCE · libcurl REST · 429/503 Backoff · AD Remote Reg</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="arch-pane" id="pane-cpp">
+              <pre class="code-view"><span class="kw">struct</span> <span class="ty">SystemsEngineer</span> {
+  <span class="cm">// Production Systems Track Record</span>
+  <span class="kw">static constexpr double</span> exp_years = <span class="num">4.3</span>;
+  <span class="ty">const char</span>* stack     = <span class="str">"Modern C++17 | VC++ | Qt6 | Win32"</span>;
+  <span class="ty">const char</span>* platforms = <span class="str">"Windows &amp; macOS Desktop"</span>;
+  <span class="ty">const char</span>* security  = <span class="str">"NIST 800-88 | DoD 5220.22-M | AES"</span>;
+  <span class="ty">const char</span>* cloud     = <span class="str">"OAuth 2.0 PKCE | libcurl | REST"</span>;
+  <span class="ty">const char</span>* tooling   = <span class="str">"WinDbg (.dmp) | ASan | CRT Heap"</span>;
+  <span class="ty">bool</span>        raii_safe = <span class="kw">true</span>;
+};</pre>
+            </div>
+
+            <div class="arch-pane" id="pane-diag">
+              <pre class="code-view"><span class="cm">// Production Root-Cause Triage Workflow</span>
+[1] <span class="ty">WinDbg (.dmp)</span>    → Analyze field crash stacks &amp; deadlocks
+[2] <span class="ty">AddressSanitizer</span> → Catch heap-use-after-free &amp; buffer overflows
+[3] <span class="ty">CRT Debug Heap</span>   → Zero-leak verification on Windows MSVC builds
+[4] <span class="ty">Thread Sync</span>      → Mutex, std::atomic, bounded producer-consumer
+[5] <span class="ty">Release SDLC</span>     → OpenSSL licensing, auto-updater, enterprise QA</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">01 · Profile Overview</div>
+          <h2>Engineering Summary</h2>
+          <p>Focused on low-level Windows internals, cross-platform Qt architecture, and deterministic C++ memory &amp; concurrency safety.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel-card about-copy">
+            <p>
+              I am a <strong>Senior Software Engineer</strong> with <strong>4.3+ years</strong> of hands-on production experience building commercial Windows and macOS desktop utilities at <strong>Stellar Information Technology Pvt. Ltd.</strong>
+            </p>
+            <p>
+              My core expertise lies in modernizing legacy <strong>VC++ / MFC</strong> codebases into clean, modular <strong>Qt Widgets &amp; pure C++17 service layers</strong>, architecting high-throughput multithreaded disk I/O pipelines with OS write-buffer bypass, and delivering compliant data sanitization and Windows Shell Extension DLLs for global enterprise markets.
+            </p>
+            <p style="margin-bottom:0;">
+              Beyond feature development, I own end-to-end release quality—debugging field crash dumps via <strong>WinDbg</strong>, eliminating leaks and race conditions using <strong>ASan</strong> and <strong>CRT Debug Heap</strong>, and shipping encrypted licensing and resilient cloud APIs.
+            </p>
+          </div>
+          <div class="panel-card">
+            <div class="meta-list">
+              <div class="meta-row"><span class="meta-key">Name</span><span class="meta-val">Soorykant Pratap Singh</span></div>
+              <div class="meta-row"><span class="meta-key">Role</span><span class="meta-val">Senior Software Engineer</span></div>
+              <div class="meta-row"><span class="meta-key">Experience</span><span class="meta-val">4.3+ Years (Sep 2022 – Present)</span></div>
+              <div class="meta-row"><span class="meta-key">Company</span><span class="meta-val">Stellar Information Technology Pvt. Ltd.</span></div>
+              <div class="meta-row"><span class="meta-key">Education</span><span class="meta-val">B.Tech CSE (IIMT, 7.10 CGPA)</span></div>
+              <div class="meta-row"><span class="meta-key">Location</span><span class="meta-val">Gurugram, India</span></div>
+              <div class="meta-row"><span class="meta-key">Email</span><span class="meta-val"><a href="mailto:spsingh8477@gmail.com">spsingh8477@gmail.com</a></span></div>
+              <div class="meta-row"><span class="meta-key">GitHub</span><span class="meta-val"><a href="https://github.com/sooryakants" target="_blank" rel="noopener">github.com/sooryakants</a></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Engineering Pillars -->
+    <section id="pillars">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">02 · Core Engineering Pillars</div>
+          <h2>What I Architect</h2>
+          <p>Four foundational engineering domains driving reliable desktop and storage systems.</p>
+        </div>
+        <div class="pillars-grid">
+          <div class="pillar-card c-cyan">
+            <div class="pillar-num">PILLAR 01</div>
+            <h3>Modern C++ &amp; Concurrency</h3>
+            <ul class="pillar-list">
+              <li>Modern C++11 / 14 / 17 &amp; STL</li>
+              <li>RAII, Smart Pointers &amp; Move Semantics</li>
+              <li>std::thread, QThread, std::atomic</li>
+              <li>Producer-Consumer &amp; IPC Pipelines</li>
+            </ul>
+          </div>
+          <div class="pillar-card c-indigo">
+            <div class="pillar-num">PILLAR 02</div>
+            <h3>Windows Internals &amp; I/O</h3>
+            <ul class="pillar-list">
+              <li>VC++, Win32 API &amp; MFC</li>
+              <li>COM Shell Extension DLLs</li>
+              <li>Raw Disk I/O &amp; Write-Buffer Bypass</li>
+              <li>NIST 800-88 &amp; DoD 5220.22-M</li>
+            </ul>
+          </div>
+          <div class="pillar-card c-emerald">
+            <div class="pillar-num">PILLAR 03</div>
+            <h3>Cross-Platform Qt UI</h3>
+            <ul class="pillar-list">
+              <li>Qt 5/6 Widgets, Core &amp; Network</li>
+              <li>Legacy MFC-to-Qt6 Modernization</li>
+              <li>Qt Linguist 7-Language i18n/l10n</li>
+              <li>macOS Hardware Diagnostics</li>
+            </ul>
+          </div>
+          <div class="pillar-card c-amber">
+            <div class="pillar-num">PILLAR 04</div>
+            <h3>Diagnostics &amp; Cloud APIs</h3>
+            <ul class="pillar-list">
+              <li>WinDbg (.dmp), ASan, CRT Heap</li>
+              <li>OpenSSL / AES Encrypted Licensing</li>
+              <li>OAuth 2.0 PKCE Loopback Flow</li>
+              <li>libcurl REST &amp; 429/503 Backoff</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Commercial Systems -->
+    <section id="systems">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">03 · Commercial Track Record</div>
+          <h2>Flagship Systems Shipped</h2>
+          <p>Production desktop and cloud-integrated utilities engineered for global Windows and macOS users.</p>
+        </div>
+        <div class="filter-bar">
+          <button class="filter-btn active" type="button" data-filter="all">All Systems</button>
+          <button class="filter-btn" type="button" data-filter="windows">Windows / Win32</button>
+          <button class="filter-btn" type="button" data-filter="macos">macOS / Qt</button>
+          <button class="filter-btn" type="button" data-filter="cloud">Security &amp; Cloud</button>
+        </div>
+        <div class="systems-grid">
+          <article class="system-card" data-category="windows macos cloud">
+            <div>
+              <div class="system-top">
+                <h3>BitRaser File Erasure (v6.0)</h3>
+                <span class="badge-pill">Windows &amp; macOS</span>
+              </div>
+              <ul class="system-bullets" style="margin-top:14px;">
+                <li>Enhanced flagship cross-platform file erasure application (v6.0) with a redesigned Qt Widgets UI, scheduled &amp; remote AD erasure, and 7-language localization via Qt Linguist (.ts/.qm).</li>
+                <li>Implemented multithreaded file, folder, free-space, trace, and volume wiping routines compliant with NIST 800-88 and DoD 5220.22-M with post-erasure verification.</li>
+              </ul>
+            </div>
+            <div class="tag-row">
+              <span class="tech-tag">C++17</span>
+              <span class="tech-tag">VC++</span>
+              <span class="tech-tag">Qt Widgets</span>
+              <span class="tech-tag">Qt Linguist</span>
+              <span class="tech-tag">OpenSSL</span>
+              <span class="tech-tag">libcurl</span>
+            </div>
+          </article>
+
+          <article class="system-card" data-category="windows">
+            <div>
+              <div class="system-top">
+                <h3>DriveCleanerEX (Japan Edition)</h3>
+                <span class="badge-pill">Windows Enterprise (JP)</span>
+              </div>
+              <ul class="system-bullets" style="margin-top:14px;">
+                <li>Delivered volume wiping, full-drive erasure, and Windows Explorer right-click quick-erase via a native COM Shell Extension DLL (IShellExtInit / IContextMenu) for the Japanese enterprise market.</li>
+                <li>Developed and localized a bootable sanitization environment adapted entirely for Japanese Windows editions.</li>
+              </ul>
+            </div>
+            <div class="tag-row">
+              <span class="tech-tag">VC++</span>
+              <span class="tech-tag">Win32 API</span>
+              <span class="tech-tag">COM Shell Extension</span>
+              <span class="tech-tag">Raw Disk I/O</span>
+              <span class="tech-tag">JP Localization</span>
+            </div>
+          </article>
+
+          <article class="system-card" data-category="windows macos cloud">
+            <div>
+              <div class="system-top">
+                <h3>Google Drive Eraser</h3>
+                <span class="badge-pill">Windows &amp; macOS</span>
+              </div>
+              <ul class="system-bullets" style="margin-top:14px;">
+                <li>Built a secure cloud data wiping solution integrating OAuth 2.0 PKCE authentication (loopback HTTP listener) and the Google Drive REST API.</li>
+                <li>Implemented an asynchronous producer-consumer multithreaded deletion pipeline with exponential-backoff rate-limiting (HTTP 429/503) for real-time purge progress.</li>
+              </ul>
+            </div>
+            <div class="tag-row">
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">Qt Network</span>
+              <span class="tech-tag">OAuth 2.0 PKCE</span>
+              <span class="tech-tag">REST API</span>
+              <span class="tech-tag">libcurl</span>
+            </div>
+          </article>
+
+          <article class="system-card" data-category="macos">
+            <div>
+              <div class="system-top">
+                <h3>Hardware Diagnostics (Mac)</h3>
+                <span class="badge-pill">macOS Native</span>
+              </div>
+              <ul class="system-bullets" style="margin-top:14px;">
+                <li>Developed a native macOS hardware diagnostics module covering CPU, GPU, memory, battery, and internal subsystem testing and troubleshooting.</li>
+                <li>Integrated hardware telemetry cleanly into cross-platform C++ / Qt desktop workflows.</li>
+              </ul>
+            </div>
+            <div class="tag-row">
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">Qt 5/6</span>
+              <span class="tech-tag">macOS Diagnostics</span>
+              <span class="tech-tag">System Testing</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source Showcase -->
+    <section id="opensource">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">04 · Open-Source C++ Showcase</div>
+          <h2>Public Engineering Repositories</h2>
+          <p>Clean, self-contained C++17 &amp; Win32 implementations with CMake, unit tests, and automated GitHub Actions CI.</p>
+        </div>
+        <div class="repos-grid">
+          <a class="repo-card" href="https://github.com/sooryakants/cpp17-secure-shredder" target="_blank" rel="noopener">
+            <div>
+              <div class="repo-title">cpp17-secure-shredder ↗</div>
+              <p class="repo-desc">Modern C++17 NIST 800-88 &amp; DoD 5220.22-M multi-pass file &amp; buffer sanitizer with RAII handles, post-write verification, and ASan CI.</p>
+            </div>
+            <div class="repo-foot"><span>C++17 · CMake · Win32/POSIX</span><span>CI Tested</span></div>
+          </a>
+          <a class="repo-card" href="https://github.com/sooryakants/async-rate-limited-pipeline" target="_blank" rel="noopener">
+            <div>
+              <div class="repo-title">async-rate-limited-pipeline ↗</div>
+              <p class="repo-desc">Bounded thread-safe producer-consumer worker pipeline in C++17 featuring exponential backoff with jitter for HTTP 429/503 retries &amp; cancellation.</p>
+            </div>
+            <div class="repo-foot"><span>C++17 · Concurrency · CTest</span><span>CI Tested</span></div>
+          </a>
+          <a class="repo-card" href="https://github.com/sooryakants/win32-raii-shell-toolkit" target="_blank" rel="noopener">
+            <div>
+              <div class="repo-title">win32-raii-shell-toolkit ↗</div>
+              <p class="repo-desc">Header-only C++17 RAII guards for Win32 HANDLE/HKEY/HMODULE &amp; COM lifecycle, paired with a documented IShellExtInit / IContextMenu skeleton.</p>
+            </div>
+            <div class="repo-foot"><span>C++17 · Win32 API · COM</span><span>MSVC CI</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Matrix -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">05 · Technical Arsenal</div>
+          <h2>Skills &amp; Tooling Matrix</h2>
+          <p>Production-proven technologies organized by architectural layer.</p>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-row">
+            <div class="stack-cat">Languages &amp; Core</div>
+            <div class="tag-row">
+              <span class="tech-tag">Modern C++ (11/14/17)</span>
+              <span class="tech-tag">VC++ (Visual C++)</span>
+              <span class="tech-tag">STL</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">OOP &amp; Design Patterns</span>
+              <span class="tech-tag">DSA</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-cat">Frameworks &amp; UI</div>
+            <div class="tag-row">
+              <span class="tech-tag">Qt 5/6 (Widgets, Core, Network, Concurrent, SQL, Linguist)</span>
+              <span class="tech-tag">MFC</span>
+              <span class="tech-tag">Win32 API</span>
+              <span class="tech-tag">COM</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-cat">Concurrency &amp; Memory</div>
+            <div class="tag-row">
+              <span class="tech-tag">std::thread</span>
+              <span class="tech-tag">QThread</span>
+              <span class="tech-tag">Mutex</span>
+              <span class="tech-tag">std::atomic</span>
+              <span class="tech-tag">RAII &amp; Smart Pointers</span>
+              <span class="tech-tag">Move Semantics</span>
+              <span class="tech-tag">IPC</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-cat">APIs, Storage &amp; Security</div>
+            <div class="tag-row">
+              <span class="tech-tag">Raw Disk I/O</span>
+              <span class="tech-tag">NIST 800-88</span>
+              <span class="tech-tag">DoD 5220.22-M</span>
+              <span class="tech-tag">Windows Shell Extensions</span>
+              <span class="tech-tag">Task Scheduler &amp; AD Registry</span>
+              <span class="tech-tag">OpenSSL / AES</span>
+              <span class="tech-tag">OAuth 2.0 (PKCE)</span>
+              <span class="tech-tag">libcurl / REST / JSON</span>
+              <span class="tech-tag">i18n / l10n</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-cat">Diagnostics, DB &amp; OS</div>
+            <div class="tag-row">
+              <span class="tech-tag">Visual Studio (MSVC)</span>
+              <span class="tech-tag">Qt Creator (qmake)</span>
+              <span class="tech-tag">WinDbg (.dmp)</span>
+              <span class="tech-tag">CRT Debug Heap</span>
+              <span class="tech-tag">AddressSanitizer (ASan)</span>
+              <span class="tech-tag">Git</span>
+              <span class="tech-tag">MariaDB / MySQL</span>
+              <span class="tech-tag">Windows · macOS · Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">06 · Career &amp; Education</div>
+          <h2>Experience Timeline</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <div>
+                <div class="timeline-role">Senior Software Engineer</div>
+                <div class="timeline-org">Stellar Information Technology Pvt. Ltd. · Gurugram, India</div>
+              </div>
+              <span class="timeline-date">Sep 2022 – Present</span>
+            </div>
+            <ul class="system-bullets">
+              <li>Engineered and maintained high-performance Windows desktop applications using Modern C++ (11/14/17), VC++, MFC, Win32 API, and COM, alongside cross-platform Qt Widgets and Qt Core applications for Windows and macOS.</li>
+              <li>Modernized legacy VC++ / MFC modules (v6.0 release) into modular Qt Widgets UI components by decoupling business logic into pure C++ service layers and localizing across 7 languages via Qt Linguist.</li>
+              <li>Architected multithreaded background disk I/O pipelines (QThread, std::thread, Qt Concurrent, mutex synchronization) with OS write-buffer bypass for direct raw storage access, improving throughput and UI responsiveness.</li>
+              <li>Diagnosed and resolved memory leaks, race conditions, and critical production crashes using CRT Debug Heap, AddressSanitizer (ASan), and WinDbg crash dump (.dmp) analysis.</li>
+              <li>Owned end-to-end feature delivery across release cycles, including design/code reviews, encrypted license activation (OpenSSL / AES), auto-updater, Windows Task Scheduler automation, custom demo builds, and enterprise root-cause resolution.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <div>
+                <div class="timeline-role">Web Developer Intern</div>
+                <div class="timeline-org">Codules Technology Pvt. Ltd. · Greater Noida, India</div>
+              </div>
+              <span class="timeline-date">Jun 2021 – Aug 2021</span>
+            </div>
+            <ul class="system-bullets">
+              <li>Developed dynamic web modules for a vehicle insurance portal using Bootstrap, JavaScript, and MySQL.</li>
+              <li>Assisted with relational database schema design and optimized SQL query retrieval for policy search and quotation comparison.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-card edu">
+            <div class="timeline-top">
+              <div>
+                <div class="timeline-role">Bachelor of Technology (B.Tech) — Computer Science &amp; Engineering</div>
+                <div class="timeline-org">IIMT College of Engineering, Greater Noida</div>
+              </div>
+              <span class="timeline-date">2018 – 2022 · CGPA 7.10 / 10.0</span>
+            </div>
+            <p style="color: var(--text-secondary); font-size: 14px;">
+              <strong>Core Coursework:</strong> Data Structures &amp; Algorithms, Operating Systems, Database Management Systems (DBMS), Object-Oriented Programming (OOP), Computer Networks.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2>Let's Build High-Performance Software</h2>
+            <p>Open to Senior C++ / VC++ / Qt / Systems Software Engineering conversations and technical collaborations. Based in Gurugram, India.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:spsingh8477@gmail.com">Email Me</a>
+            <button class="btn btn-secondary" id="copy-email-btn" type="button">Copy Email</button>
+            <a class="btn btn-secondary" href="https://github.com/sooryakants" target="_blank" rel="noopener">GitHub Profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Soorykant Pratap Singh · Senior Software Engineer (C++17 · VC++ · Qt · Win32) · Gurugram, India
+    </div>
+  </footer>
+
+  <!-- ATS Resume Print Modal -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-label="Formatted ATS Resume">
+    <div class="modal-sheet">
+      <div class="modal-toolbar">
+        <strong>ATS Resume Preview — Soorykant Pratap Singh</strong>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-primary btn-sm" id="print-resume-btn" type="button">Print / Save PDF</button>
+          <button class="btn btn-secondary btn-sm" id="close-resume-modal" type="button" style="color:#0f172a; background:#f1f5f9;">Close</button>
+        </div>
+      </div>
+      <div class="resume-preview">
+        <h3>Soorykant Pratap Singh</h3>
+        <div class="r-sub">Senior Software Engineer | Modern C++ (11/14/17) • VC++ • Qt (Widgets, Core) • MFC • Win32 API</div>
+        <p>Gurugram, India · spsingh8477@gmail.com · github.com/sooryakants · sooryakants.github.io</p>
+
+        <h4>Professional Summary</h4>
+        <p>Senior C++ / VC++ &amp; Qt Software Engineer with 4.3+ years of experience architecting high-performance Windows and cross-platform desktop applications using Modern C++ (11/14/17), VC++, MFC, Win32 API, and Qt (Widgets, Core). Proven expertise in multithreaded disk I/O, low-level file system utilities, secure data sanitization (NIST 800-88, DoD 5220.22-M), legacy MFC-to-Qt UI modernization, memory-leak profiling, and end-to-end SDLC delivery.</p>
+
+        <h4>Technical Skills</h4>
+        <p><strong>Languages:</strong> C++ (11/14/17), VC++, STL, SQL &nbsp;|&nbsp; <strong>Frameworks:</strong> Qt 5/6 (Widgets, Core, Network, Concurrent, SQL, Linguist), MFC, Win32 API, COM &nbsp;|&nbsp; <strong>Core:</strong> std::thread, QThread, Mutex, std::atomic, RAII, Smart Pointers, Move Semantics, IPC &nbsp;|&nbsp; <strong>Security &amp; APIs:</strong> Raw Disk I/O, NIST 800-88, DoD 5220.22-M, Shell Extensions, Task Scheduler, AD Registry, OpenSSL, libcurl, OAuth 2.0 (PKCE), REST/JSON, i18n/l10n &nbsp;|&nbsp; <strong>Tools:</strong> MSVC, Qt Creator (qmake), WinDbg, CRT Debug Heap, ASan, Git, MariaDB, MySQL.</p>
+
+        <h4>Work Experience</h4>
+        <p><strong>Senior Software Engineer — Stellar Information Technology Pvt. Ltd.</strong> (Sep 2022 – Present | Gurugram, India)</p>
+        <ul>
+          <li>Engineered high-performance Windows &amp; macOS desktop applications using Modern C++ (11/14/17), VC++, MFC, Win32 API, COM, and Qt.</li>
+          <li>Modernized legacy VC++ / MFC modules (v6.0) into modular Qt Widgets UI with pure C++ service layers and 7-language Qt Linguist localization.</li>
+          <li>Architected multithreaded disk I/O pipelines with OS write-buffer bypass for direct raw storage access.</li>
+          <li>Diagnosed memory leaks, race conditions, and crashes using CRT Debug Heap, AddressSanitizer (ASan), and WinDbg (.dmp) analysis.</li>
+          <li>Owned release delivery: OpenSSL/AES licensing, auto-updater, Windows Task Scheduler automation, custom demo builds, and client RCA.</li>
+        </ul>
+        <p style="margin-top:8px;"><strong>Web Developer Intern — Codules Technology Pvt. Ltd.</strong> (Jun 2021 – Aug 2021 | Greater Noida, India)</p>
+        <ul>
+          <li>Developed vehicle insurance portal modules (Bootstrap, JavaScript, MySQL) and optimized SQL query retrieval.</li>
+        </ul>
+
+        <h4>Education</h4>
+        <p><strong>B.Tech — Computer Science and Engineering</strong>, IIMT College of Engineering, Greater Noida (2018 – 2022) · CGPA: 7.10 / 10.0</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
